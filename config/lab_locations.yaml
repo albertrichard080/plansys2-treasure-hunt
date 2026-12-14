@@ -1,0 +1,13 @@
+# Locations in the lab for the real ROSbot, in metres.
+# Frame: the robot at the start, x forward and y to the left. Put the robot in
+# "start" facing +x before launching; nothing else has to be calibrated.
+# Measure the other points with a tape (or drive there with teleop and read
+# /rosbot_N/odometry/filtered): each one must be a spot from which the printed
+# marker of that location can be seen after turning in place, about 1 m from it.
+# The floor between the points must be free: in the lab every pair is joined by a
+# straight segment (no roadmap file).
+start: {x: 0.0, y: 0.0}
+a:     {x: 1.5, y: 1.0}
+b:     {x: 3.0, y: -1.0}
+c:     {x: 3.0, y: 1.0}
+d:     {x: 1.5, y: -1.0}

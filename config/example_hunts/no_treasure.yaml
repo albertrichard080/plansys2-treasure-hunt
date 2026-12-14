@@ -1,0 +1,12 @@
+# The clues run out before the treasure is revealed: the controller has to stop
+# and say that the hunt cannot be completed.
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    locations: ["A", "B", "C", "D"]
+    descriptions: ["There is a clue in C.", "", "Sorry, nothing else.", ""]
+    clue_locations: ["C", "", "", ""]
+    key_locations: ["", "", "", ""]
+    treasure_locations: ["", "", "", ""]
+    key_here: [false, false, false, false]
+    treasure_here: [false, false, false, false]

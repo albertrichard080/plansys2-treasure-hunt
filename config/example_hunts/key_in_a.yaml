@@ -1,0 +1,16 @@
+# The first marker says that the key is right there (key_here, no key_location),
+# so the robot has to go back to A once it knows where the treasure is.
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    locations: ["A", "B", "C", "D"]
+    descriptions:
+      - "The key is right here. The next clue is in C."
+      - "Nothing to see here."
+      - "The treasure is in D."
+      - "Here is the treasure! You can open it only if you have the key."
+    clue_locations: ["C", "", "", ""]
+    key_locations: ["", "", "", ""]
+    treasure_locations: ["", "", "D", ""]
+    key_here: [true, false, false, false]
+    treasure_here: [false, false, false, true]

@@ -1,0 +1,7 @@
+# PlanSys2 with the POPF planner (the 4.0 packages default to Kairos)
+planner:
+  ros__parameters:
+    plan_solver_timeout: 15.0
+    plan_solver_plugins: ["POPF"]
+    POPF:
+      plugin: "plansys2/POPFPlanSolver"

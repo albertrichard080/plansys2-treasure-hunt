@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>treasure_hunter</name>
+  <version>0.1.0</version>
+  <description>Treasure hunt planned with PlanSys2 (Experimental Robotics Lab, assignment 2)</description>
+  <maintainer email="141661132+albertrichard080@users.noreply.github.com">Richard Albert K M</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>plansys2_bringup</exec_depend>
+  <exec_depend>plansys2_executor</exec_depend>
+  <exec_depend>plansys2_popf_plan_solver</exec_depend>
+  <exec_depend>plansys2_support_py</exec_depend>
+  <exec_depend>treasure_hunt</exec_depend>
+  <exec_depend>treasure_hunt_interfaces</exec_depend>
+  <exec_depend>erl1</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

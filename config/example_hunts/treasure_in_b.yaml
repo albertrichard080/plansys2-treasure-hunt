@@ -1,0 +1,17 @@
+# Same markers, different hunt: the treasure is in B and the key in C.
+# ros2 launch treasure_hunter treasure_hunt_sim.launch.py \
+#   clues_file:=$(ros2 pkg prefix treasure_hunter)/share/treasure_hunter/config/example_hunts/treasure_in_b.yaml
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    locations: ["A", "B", "C", "D"]
+    descriptions:
+      - "Nothing here, go and look in D."
+      - "Here is the treasure! You can open it only if you have the key."
+      - "Here is the key!"
+      - "The treasure is in B, but the key is in C."
+    clue_locations: ["D", "", "", ""]
+    key_locations: ["", "", "", "C"]
+    treasure_locations: ["", "", "", "B"]
+    key_here: [false, false, true, false]
+    treasure_here: [false, true, false, false]

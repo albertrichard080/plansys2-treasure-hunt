@@ -1,0 +1,22 @@
+# Extra waypoints and drivable segments for treasure_world.sdf (world frame, metres).
+# The locations themselves (start, a, b, c, d) come from locations.yaml.
+# The wall at y = 0 (x from -4 to 4) and the one at x = 3 (y from 3.8 to 9.8) block
+# most straight lines, so the robot goes around them through these four corners.
+waypoints:
+  sw: {x: -6.0, y: -2.0}
+  se: {x: 6.0, y: -2.0}
+  nw: {x: -6.0, y: 2.0}
+  ne: {x: 6.0, y: 2.0}
+edges:
+  - [start, a]
+  - [start, c]
+  - [start, sw]
+  - [start, se]
+  - [a, c]
+  - [a, sw]
+  - [c, se]
+  - [sw, nw]
+  - [se, ne]
+  - [nw, ne]
+  - [nw, d]
+  - [ne, b]
